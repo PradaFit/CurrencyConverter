@@ -43,7 +43,7 @@ A Windows Forms application for converting USD to various world currencies, with
 ## Setup
 
 1. Clone this repository
-2. Open the solution in Visual Studio 2022
+2. Open the solution in Visual Studio 2022 or 2026
 3. Build and run
 
 ### Discord Integration (Optional)
@@ -66,3 +66,4 @@ MIT License
 ## Author
 
 PradaFit - [GitHub](https://github.com/PradaFit)
+
