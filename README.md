@@ -65,5 +65,6 @@ MIT License
 
 ## Author
 
-PradaFit - [GitHub](https://github.com/PradaFit)
+PradaFit - [GitHub](https://github.com/PradaFit) - [LinkedIn](https://www.linkedin.com/in/srdjanlopez/)
+
 
